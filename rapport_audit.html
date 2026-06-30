@@ -1,0 +1,76 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>CyberSOC - Rapport d'Audit</title>
+        <style>
+            body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #0f172a; color: #e2e8f0; margin: 0; padding: 40px; }
+            .container { max-width: 1000px; margin: auto; }
+            .header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); padding: 30px; border-radius: 12px; border: 1px solid #334155; margin-bottom: 30px; }
+            h1 { color: #38bdf8; margin: 0; font-size: 24px; letter-spacing: 0.5px; }
+            .meta { color: #94a3b8; margin-top: 10px; font-size: 14px; }
+            .card { background-color: #1e293b; border-radius: 10px; border: 1px solid #334155; padding: 25px; margin-bottom: 20px; transition: transform 0.2s; }
+            .card:hover { transform: translateY(-2px); }
+            .status-ras { border-left: 6px solid #10b981; }
+            .status-alert { border-left: 6px solid #ef4444; box-shadow: 0 0 15px rgba(239, 68, 68, 0.1); }
+            .card-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #334155; padding-bottom: 15px; margin-bottom: 15px; }
+            .ip-title { font-size: 18px; font-weight: bold; color: #f8fafc; }
+            .badge { padding: 6px 12px; font-weight: bold; border-radius: 6px; font-size: 12px; text-transform: uppercase; }
+            .badge-ras { background-color: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid #10b981; }
+            .badge-alert { background-color: rgba(239, 68, 68, 0.2); color: #f87171; border: 1px solid #ef4444; }
+            .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 15px; }
+            .info-item { background-color: #0f172a; padding: 12px; border-radius: 6px; border: 1px solid #1e293b; }
+            .info-label { font-size: 12px; color: #94a3b8; text-transform: uppercase; }
+            .info-value { font-size: 15px; font-weight: 600; margin-top: 4px; }
+            table { width: 100%; border-collapse: collapse; margin-top: 15px; background-color: #0f172a; border-radius: 6px; overflow: hidden; }
+            th { background-color: #334155; color: #f8fafc; text-align: left; padding: 10px 15px; font-size: 13px; }
+            td { padding: 10px 15px; border-bottom: 1px solid #1e293b; font-size: 14px; }
+            tr:last-child td { border-bottom: none; }
+            .port-num { color: #38bdf8; font-weight: bold; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>🛡️ Plateforme CyberSOC — Analyse de Risques IA</h1>
+                <div class="meta">Rapport d'audit automatisé généré le 30/06/2026 à 17:27 | ECE Paris — Sujet 9</div>
+            </div>
+    
+            <div class="card status-ras">
+                <div class="card-header">
+                    <div class="ip-title">Machine : 127.0.0.1</div>
+                    <span class="badge badge-ras">✓ Conforme</span>
+                </div>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-label">Statut Système</div>
+                        <div class="info-value" style="color: #34d399;">UP</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Flux suspects (Services inconnus)</div>
+                        <div class="info-value" style="color: #94a3b8;">0.0%</div>
+                    </div>
+                </div>
+                <p style="margin: 5px 0; font-size: 14px;"><strong>Ports ouverts détectés :</strong> 1</p>
+        
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Port</th>
+                            <th>Service Réseau</th>
+                            <th>Version Logitielle Détectée</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            
+                        <tr>
+                            <td class="port-num">#631</td>
+                            <td><code style="background:#1e293b; padding:2px 6px; border-radius:4px;">ipp</code></td>
+                            <td style="color: #94a3b8;">2.4</td>
+                        </tr>
+                </tbody></table></div>
+        </div>
+    </body>
+    </html>
+    

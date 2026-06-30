@@ -1,0 +1,16 @@
+[
+    {
+        "ip": "127.0.0.1",
+        "statut": "up",
+        "ports_ouverts": [
+            {
+                "port": 631,
+                "service": "ipp",
+                "version": "2.4"
+            }
+        ],
+        "score_ia": 1,
+        "danger_ratio": 0.0,
+        "criticite": "MEDIUM"
+    }
+]
